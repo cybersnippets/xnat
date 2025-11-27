@@ -170,7 +170,7 @@
         <gson.version>2.9.0</gson.version>
         <auto-value.version>1.7.4</auto-value.version>
         <h2.version>1.4.200</h2.version>
-        <eclipse-jgit.version>4.5.4.201711221230-r</eclipse-jgit.version>
+        <eclipse-jgit.version>5.13.4.202507202350-r</eclipse-jgit.version>
 
         <!-- Eventually upgrade to these versions. Staying with more moderate version in xnat_builder_1_7dev -->
         <!-- hibernate.version>5.0.3.Final</hibernate.version>

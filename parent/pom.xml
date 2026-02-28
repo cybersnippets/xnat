@@ -178,7 +178,7 @@
         <hibernate-validator.version>5.2.2.Final</hibernate-validator.version -->
         <hibernate-commons.version>4.0.5.Final</hibernate-commons.version>
         <hibernate-jpa-2.1.version>1.0.2.Final</hibernate-jpa-2.1.version>
-        <hibernate-validator.version>4.3.2.Final</hibernate-validator.version>
+        <hibernate-validator.version>6.2.0.Final</hibernate-validator.version>
         <hibernate.version>4.3.11.Final</hibernate.version>
         <httpcomponents-client.version>4.5.13</httpcomponents-client.version>
         <httpcomponents-core.version>4.4.6</httpcomponents-core.version>

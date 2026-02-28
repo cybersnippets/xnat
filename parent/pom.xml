@@ -130,7 +130,7 @@
         <axis.version>1.4</axis.version>
         <msv.version>2013.6.1</msv.version>
         <cglib.version>2.2.2</cglib.version>
-        <commons-beanutils.version>1.9.4</commons-beanutils.version>
+        <commons-beanutils.version>1.11.0</commons-beanutils.version>
         <commons-cli.version>1.4</commons-cli.version>
         <commons-codec.version>1.10</commons-codec.version>
         <commons-compress.version>1.24.0</commons-compress.version>
